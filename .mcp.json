@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geisterhand": {
+      "command": "${user_config.program}",
+      "args": ["mcp", "--sprache", "en"]
+    }
+  }
+}
