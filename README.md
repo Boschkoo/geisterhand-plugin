@@ -40,7 +40,7 @@ It starts one small script, `server/start.js`. The script checks that the file e
 
 ## Privacy
 
-Geisterhand sends nothing to its author or to any other service. What Claude reads on the hidden screen goes to Claude as the answer to a tool call, like in every other tool. Geisterhand keeps a history and error reports on your PC in `%LOCALAPPDATA%\Geisterhand`; the history lists the steps with program and window names, typed text only as a length. You can delete that folder at any time.
+The current version of Geisterhand (0.13.3) sends nothing to its author or to any other service. The program already asks whether it may send error reports in a later version; so far nothing is sent, even if you agree. What Claude reads on the hidden screen goes to Claude as the answer to a tool call, like in every other tool. Geisterhand keeps a history and error reports on your PC in `%LOCALAPPDATA%\Geisterhand`; the history lists the steps with program and window names, typed text only as a length. You can delete that folder at any time.
 
 ## If it does not work
 
