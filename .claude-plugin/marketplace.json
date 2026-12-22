@@ -1,7 +1,15 @@
 {
   "name": "boschkoo",
-  "owner": { "name": "Boschkoo", "url": "https://github.com/Boschkoo" },
+  "description": "Plugins by Boschkoo",
+  "owner": {
+    "name": "Boschkoo",
+    "url": "https://github.com/Boschkoo"
+  },
   "plugins": [
-    { "name": "geisterhand", "source": "./", "description": "Lets Claude operate Windows programs and websites on a hidden desktop, so you keep your mouse, keyboard and screen." }
+    {
+      "name": "geisterhand",
+      "source": "./",
+      "description": "Lets Claude operate Windows programs and websites on a hidden desktop, so you keep your mouse, keyboard and screen."
+    }
   ]
 }
