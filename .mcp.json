@@ -1,8 +1,9 @@
 {
   "mcpServers": {
     "geisterhand": {
-      "command": "${user_config.program}",
-      "args": ["mcp", "--sprache", "en"]
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/start.js"],
+      "env": { "GEISTERHAND_EXE": "${user_config.program}" }
     }
   }
 }

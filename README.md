@@ -7,6 +7,7 @@ This plugin connects Claude to the Geisterhand program and brings a skill that e
 ## What you need
 
 - Windows 10 or 11, 64 bit (tested on one PC with Windows 11 so far)
+- [Node.js](https://nodejs.org) 18 or newer
 - Claude Code, or Cowork running on that PC. In a plain chat only the skill loads, not the connection.
 
 ## Set up
@@ -14,7 +15,7 @@ This plugin connects Claude to the Geisterhand program and brings a skill that e
 1. Download `geisterhand.exe` from the [latest release](https://github.com/Boschkoo/geisterhand/releases/latest). The release page lists its SHA-256 checksum. The file is not signed, so Windows may warn you the first time.
 2. Put it at `C:\Geisterhand\geisterhand.exe`. In Claude Code you can choose another place and enter the path when the plugin asks for it.
 3. Start it once and choose which screen Geisterhand may use.
-4. Install this plugin and start a new session. In Claude Code: `/plugin install geisterhand --marketplace Boschkoo/geisterhand-plugin`
+4. Install this plugin and start a new session.
 
 ## Try it
 
@@ -35,7 +36,7 @@ Geisterhand gives Claude wide access to your PC. By default it can reach every w
 
 ## What this plugin runs
 
-It starts one local program, the `geisterhand.exe` you downloaded, with the arguments `mcp --sprache en`. It downloads nothing, has no hooks and changes no Claude settings. The source code of the program is public: [Boschkoo/geisterhand](https://github.com/Boschkoo/geisterhand).
+It starts one small script, `server/start.js`. The script checks that the file exists and starts the `geisterhand.exe` you downloaded with the arguments `mcp --sprache en`. It downloads nothing, has no hooks and changes no Claude settings. The source code of the program is public: [Boschkoo/geisterhand](https://github.com/Boschkoo/geisterhand).
 
 ## Privacy
 
@@ -43,7 +44,7 @@ Geisterhand sends nothing to its author or to any other service. What Claude rea
 
 ## If it does not work
 
-- **The server does not start:** check that the file is at the path you entered and that it starts with a double click.
+- **The server does not start:** check that Node.js is installed, that the file is at the path you entered and that it starts with a double click.
 - **Claude says it is stopped ("angehalten"):** press "Resume" in the Geisterhand window.
 - **A program does not react:** games and programs that only react to the real mouse cannot be operated.
 
