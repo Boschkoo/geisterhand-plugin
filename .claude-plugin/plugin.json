@@ -1,7 +1,7 @@
 {
   "name": "geisterhand",
   "displayName": "Geisterhand",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Lets Claude operate Windows programs and websites on a hidden desktop, so you keep your mouse, keyboard and screen.",
   "author": { "name": "Boschkoo", "url": "https://github.com/Boschkoo" },
   "homepage": "https://geisterhand.tech",
